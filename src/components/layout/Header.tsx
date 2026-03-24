@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTheme } from "@/components/ThemeProvider";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -32,7 +33,14 @@ export function Header() {
         <div className="flex items-center gap-6 group">
           <a href="#" className="flex items-center gap-3 no-underline cursor-pointer">
             <div>
-              <img src="https://rabbitfoot.tech/images/logo.svg" alt="logo" className={`transition-all duration-500 w-50 md:w-auto ${mounted && theme === 'light' ? 'invert' : ''}`} />
+              <Image 
+                src="https://rabbitfoot.tech/images/logo.svg" 
+                alt="logo" 
+                width={180} 
+                height={40} 
+                className={`transition-all duration-500 w-[180px] md:w-auto ${mounted && theme === 'light' ? 'invert' : ''}`} 
+                priority
+              />
             </div>
           </a>
 

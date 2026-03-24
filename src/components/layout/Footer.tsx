@@ -1,4 +1,5 @@
 import { Reveal } from "@/components/ui/Reveal";
+import Image from "next/image";
 
 export function Footer() {
   return (
@@ -7,7 +8,12 @@ export function Footer() {
         
         <Reveal className="cursor-pointer">
           <div>
-            <img src="https://rabbitfoot.tech/images/logo.svg" alt="logo" />
+            <Image 
+              src="https://rabbitfoot.tech/images/logo.svg" 
+              alt="logo" 
+              width={120} 
+              height={30} 
+            />
           </div>
         </Reveal>
 
