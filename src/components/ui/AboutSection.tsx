@@ -15,7 +15,7 @@ export function AboutSection() {
               <strong className="text-slate-900 dark:text-white">Rabbit Foot</strong> builds customizable Telegram and Web-based casino applications. By merging encrypted back-end tech with blockchain and social features, we offer a complete white-label stack designed for the next generation of players.
             </p>
             <p className="text-emerald font-bold italic tracking-tight text-sm md:text-base">
-              "Launch your casino today. Disrupt the rules. Own the house."
+              &quot;Launch your casino today. Disrupt the rules. Own the house.&quot;
             </p>
           </div>
         </Reveal>
@@ -29,7 +29,7 @@ export function AboutSection() {
                 <div className="text-emerald text-xl md:text-2xl font-black">✦</div>
                 <div>
                   <h5 className="text-slate-900 dark:text-white font-bold uppercase text-[10px] md:text-xs tracking-widest mb-1">Telegram & Web Based</h5>
-                  <p className="text-slate-500 dark:text-gray-500 text-xs md:text-sm">Play anywhere, anytime. Native integration for the world's fastest growing social platform.</p>
+                  <p className="text-slate-500 dark:text-gray-500 text-xs md:text-sm">Play anywhere, anytime. Native integration for the world&apos;s fastest growing social platform.</p>
                 </div>
               </div>
               <div className="flex gap-4 md:gap-6 items-start">

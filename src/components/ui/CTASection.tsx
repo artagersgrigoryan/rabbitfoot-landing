@@ -12,7 +12,7 @@ export function CTASection() {
             OWN THE <br className="sm:hidden" /><span className="text-emerald">HOUSE.</span>
           </h2>
           <p className="text-slate-600 dark:text-gray-400 max-w-2xl mx-auto mb-12 font-medium leading-relaxed italic text-sm md:text-base">
-            Don't let the platforms take the edge. Deploy your own proprietary gaming ecosystem in days, not months. Secure your spot in the next era of social casinos.
+            Don&apos;t let the platforms take the edge. Deploy your own proprietary gaming ecosystem in days, not months. Secure your spot in the next era of social casinos.
           </p>
           <button className="btn-glow-pulse px-14 py-6 rounded-xl font-black text-lg italic uppercase tracking-[0.2em] shadow-[0_4px_0_#008f4a] active:translate-y-1 active:shadow-none hover:-translate-y-1">
             INITIALIZE DEPLOYMENT

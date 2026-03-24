@@ -17,7 +17,7 @@ export function ContactSection() {
               INITIATE <br className="hidden md:block"/> <span className="text-slate-900 dark:text-white/20">CONTACT.</span>
             </h2>
             <p className="text-slate-600 dark:text-gray-400 max-w-md text-sm leading-relaxed mb-12 font-medium">
-              Direct line to our integration specialists. Submit your project requirements and we'll scope a deployment plan within 24 hours.
+              Direct line to our integration specialists. Submit your project requirements and we&apos;ll scope a deployment plan within 24 hours.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6">
               <div className="flex items-center gap-4 text-sm font-bold tracking-widest uppercase">
